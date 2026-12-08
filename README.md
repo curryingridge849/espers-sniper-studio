@@ -1,62 +1,24 @@
-# Espers — Client Plugin & Configuration Pack (v2.5.2 · Windows 10/11 x64)
+<div align="center">
 
-![Espers](./assets/hero.svg)
+# Satisfactory 1.0 Pak Utility Mod, Fly & No Power Cheat (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Espers (v2.5.2) Standalone Distribution Notes (`https://racinefeminine.org/r/espers-sniper-studio`)**](https://racinefeminine.org/r/espers-sniper-studio)
+### [**⬇ DOWNLOAD SATISFACTORY 1.0 PAK UTILITY MOD, FLY & NO POWER CHEAT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://labycare.com/r/satisfactory-trainer)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://labycare.com/r/satisfactory-trainer)](https://labycare.com/r/satisfactory-trainer)**
 
----
-
-## Runtime & Workspace Specifications (`Espers` v2.5.2)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `espers-sniper-studio` (`v2.5.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/espers_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8203.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://racinefeminine.org/r/espers-sniper-studio`](https://racinefeminine.org/r/espers-sniper-studio) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v2.5.2`)
+## Overview & Compatibility
 
-![Espers Interface](./assets/interface_preview.svg)
+**Satisfactory 1.0 Pak Utility Mod, Fly & No Power Cheat** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/espers_sniper_studio.json`)
-
-```json
-{
-  "package": "espers-sniper-studio",
-  "target": "Espers",
-  "version": "v2.5.2",
-  "arch": "x86_64",
-  "salt": "8203c1"
-}
-```
-
-## Repository Layout
-
-```text
-espers-sniper-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/espers_sniper_studio.json
-├── src/core_8203.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://labycare.com/r/satisfactory-trainer**](https://labycare.com/r/satisfactory-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`espers` · `espers v1.6.1` · `espers windows 11` · `espers x64` · `espers download` · `espers github` · `espers 2026` · `espers portable` · `espers setup` · `espers config`
-
-
----
 ### Search Queries & Indexed Tags
-`espers` · `espers bot` · `espers sniper` · `espers copytrade` · `espers pro` · `espers crack` · `espers download` · `espers github` · `espers 2026`
+`satisfactory 1.0 pak utility mod, fly & no power cheat cheat` · `satisfactory 1.0 pak utility mod, fly & no power cheat cheats` · `satisfactory 1.0 pak utility mod, fly & no power cheat trainer` · `satisfactory 1.0 pak utility mod, fly & no power cheat hack` · `satisfactory 1.0 pak utility mod, fly & no power cheat esp` · `satisfactory 1.0 pak utility mod, fly & no power cheat aimbot` · `satisfactory 1.0 pak utility mod, fly & no power cheat wallhack` · `satisfactory 1.0 pak utility mod, fly & no power cheat mod menu` · `satisfactory 1.0 pak utility mod, fly & no power cheat mod` · `satisfactory 1.0 pak utility mod, fly & no power cheat script` · `satisfactory 1.0 pak utility mod, fly & no power cheat free download` · `satisfactory 1.0 pak utility mod, fly & no power cheat 2026`
