@@ -2,7 +2,7 @@
 
 ![Espers](./assets/hero.svg)
 
-### [**⬇ Espers (v2.5.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Espers (v2.5.2) Standalone Distribution Notes (`https://racinefeminine.org/r/espers-sniper-studio`)**](https://racinefeminine.org/r/espers-sniper-studio)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -15,7 +15,7 @@
 | **Package** | `espers-sniper-studio` (`v2.5.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/espers_sniper_studio.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_8203.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://racinefeminine.org/r/espers-sniper-studio`](https://racinefeminine.org/r/espers-sniper-studio) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ espers-sniper-studio/
 ## Category Tags & Keywords
 
 `espers` · `espers v1.6.1` · `espers windows 11` · `espers x64` · `espers download` · `espers github` · `espers 2026` · `espers portable` · `espers setup` · `espers config`
+
+
+---
+### Search Queries & Indexed Tags
+`espers` · `espers bot` · `espers sniper` · `espers copytrade` · `espers pro` · `espers crack` · `espers download` · `espers github` · `espers 2026`
